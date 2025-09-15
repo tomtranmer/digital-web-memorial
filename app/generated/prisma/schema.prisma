@@ -1,0 +1,51 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+// Looking for ways to speed up your queries, or scale easily with your serverless or edge functions?
+// Try Prisma Accelerate: https://pris.ly/cli/accelerate-init
+
+generator client {
+  provider = "prisma-client-js"
+  output   = "../app/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model Memory {
+  id         Int       @id @default(autoincrement())
+  text       String?
+  photo      String? // base64 encoded image data
+  photoType  String? // MIME type of the image (e.g., "image/jpeg")
+  youtubeUrl String? // YouTube video URL
+  isHidden   Boolean   @default(false)
+  rotation   Int       @default(0) // Rotation in degrees (0, 90, 180, 270)
+  createdAt  DateTime  @default(now())
+  likes      Like[]
+  comments   Comment[]
+}
+
+model Like {
+  id        Int      @id @default(autoincrement())
+  memoryId  Int
+  ipAddress String // Track likes by IP address for simple implementation
+  createdAt DateTime @default(now())
+
+  memory Memory @relation(fields: [memoryId], references: [id], onDelete: Cascade)
+
+  @@unique([memoryId, ipAddress]) // Prevent duplicate likes from same IP
+}
+
+model Comment {
+  id        Int      @id @default(autoincrement())
+  memoryId  Int
+  author    String? // Optional author name
+  content   String
+  ipAddress String // Track comments by IP address
+  isHidden  Boolean  @default(false) // Allow hiding inappropriate comments
+  createdAt DateTime @default(now())
+
+  memory Memory @relation(fields: [memoryId], references: [id], onDelete: Cascade)
+}

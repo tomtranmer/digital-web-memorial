@@ -1,0 +1,33 @@
+{
+  "buildCommand": "prisma generate && prisma migrate deploy && next build",
+  "installCommand": "npm install",
+  "framework": "nextjs",
+  "regions": ["iad1"],
+  "functions": {
+    "app/api/memories/route.ts": {
+      "maxDuration": 30,
+      "memory": 1024
+    },
+    "app/api/memories/[id]/rotate/route.ts": {
+      "maxDuration": 30,
+      "memory": 2048
+    },
+    "app/api/memories/[id]/comments/route.ts": {
+      "maxDuration": 30,
+      "memory": 1024
+    },
+    "app/api/memories/[id]/comments/[commentId]/route.ts": {
+      "maxDuration": 30,
+      "memory": 1024
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/api/(.*)",
+      "destination": "/api/$1"
+    }
+  ],
+  "env": {
+    "SHARP_IGNORE_GLOBAL_LIBVIPS": "true"
+  }
+}

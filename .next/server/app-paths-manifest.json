@@ -1,0 +1,15 @@
+{
+  "/_not-found/page": "app/_not-found/page.js",
+  "/admin/page": "app/admin/page.js",
+  "/api/memories/[id]/comments/[commentId]/route": "app/api/memories/[id]/comments/[commentId]/route.js",
+  "/api/memories/[id]/comments/route": "app/api/memories/[id]/comments/route.js",
+  "/api/memories/[id]/likes/route": "app/api/memories/[id]/likes/route.js",
+  "/api/memories/[id]/rotate/route": "app/api/memories/[id]/rotate/route.js",
+  "/api/memories/[id]/route": "app/api/memories/[id]/route.js",
+  "/api/memories/admin/route": "app/api/memories/admin/route.js",
+  "/api/memories/download/route": "app/api/memories/download/route.js",
+  "/api/memories/route": "app/api/memories/route.js",
+  "/favicon.ico/route": "app/favicon.ico/route.js",
+  "/page": "app/page.js",
+  "/submit/page": "app/submit/page.js"
+}

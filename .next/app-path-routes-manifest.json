@@ -1,0 +1,15 @@
+{
+  "/_not-found/page": "/_not-found",
+  "/admin/page": "/admin",
+  "/api/memories/[id]/comments/[commentId]/route": "/api/memories/[id]/comments/[commentId]",
+  "/api/memories/[id]/comments/route": "/api/memories/[id]/comments",
+  "/api/memories/[id]/likes/route": "/api/memories/[id]/likes",
+  "/api/memories/[id]/rotate/route": "/api/memories/[id]/rotate",
+  "/api/memories/[id]/route": "/api/memories/[id]",
+  "/api/memories/admin/route": "/api/memories/admin",
+  "/api/memories/download/route": "/api/memories/download",
+  "/api/memories/route": "/api/memories",
+  "/favicon.ico/route": "/favicon.ico",
+  "/page": "/",
+  "/submit/page": "/submit"
+}

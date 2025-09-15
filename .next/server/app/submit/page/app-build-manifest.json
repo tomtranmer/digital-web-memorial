@@ -1,0 +1,15 @@
+{
+  "pages": {
+    "/submit/page": [
+      "static/chunks/ff1a16fafef87110.js",
+      "static/chunks/7dd66bdf8a7e5707.js",
+      "static/chunks/1e90320d358a214b.css",
+      "static/chunks/c61f071c3508ab73.js",
+      "static/chunks/f9f7c86cb1486f12.js",
+      "static/chunks/5405ca36e7dc5650.js",
+      "static/chunks/1b3a8db5bf4ce1b3.js",
+      "static/chunks/8082ab48faca5ea1.js",
+      "static/chunks/turbopack-a8dce57c849321f8.js"
+    ]
+  }
+}
