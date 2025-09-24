@@ -46,7 +46,7 @@ A beautiful, modern web application for creating digital memorials to honor love
 
 1. **Clone the repository**
    ```bash
-   git clone <repository-url>
+   git clone https://github.com/tomtranmer/digital-memorial.git
    cd digital-memorial-site
    ```
 
